@@ -331,4 +331,3 @@ GarryLink does not distribute Garry's Mod itself. Users are responsible for obta
   Removed G-Man from my brain. (idk how he got there)
 </p>
 
-ps glink isnt released cause its under beta maintenance, either 0.1.5 or 0.1.6 will be the release
