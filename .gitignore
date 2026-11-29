@@ -1,0 +1,5 @@
+.tooling/
+artifacts/
+[Bb]in/
+[Oo]bj/
+.vs/
