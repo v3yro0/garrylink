@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../networking/GLink.Protocol.csproj" />
+    <Compile Include="../../server/BspCollision.cs" Link="BspCollision.cs" />
+    <Compile Include="../../server/LooseContent.cs" Link="LooseContent.cs" />
+    <Compile Include="../../server/World.cs" Link="World.cs" />
+    <Compile Include="../../server/Sessions.cs" Link="Sessions.cs" />
+  </ItemGroup>
+</Project>

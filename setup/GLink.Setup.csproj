@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>GLink</AssemblyName>
+    <Version>0.1.7</Version>
+    <ApplicationIcon>assets/glink.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="HostingSmoke" />
+    <ProjectReference Include="../hosting/GLink.Hosting.csproj" />
+    <EmbeddedResource Include="../lua/**/*.lua" LogicalName="Payload/lua/%(RecursiveDir)%(Filename)%(Extension)" />
+    <EmbeddedResource Include="../materials/glink/logo.png" LogicalName="Payload/materials/glink/logo.png" />
+    <EmbeddedResource Include="assets/glink.ico" LogicalName="GLink.Icon" />
+  </ItemGroup>
+</Project>
